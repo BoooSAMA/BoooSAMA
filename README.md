@@ -20,16 +20,6 @@
 
   <br><br>
 
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td valign="top">
-        <img height="170px" src="https://github-readme-activity-graph.vercel.app/graph?username=BoooSAMA&theme=tokyonight&hide_border=true&area=true" />
-      </td>
-    </tr>
-  </table>
-
-  <br>
-
   <h3>Arsenal &amp; Tech Stack</h3>
   <img src="https://skillicons.dev/icons?i=cs,dotnet,flutter,dart,kotlin,androidstudio,astro,typescript,tailwind,html,css,git,github,linux&theme=dark&perline=14" />
 
