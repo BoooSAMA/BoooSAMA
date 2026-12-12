@@ -7,8 +7,9 @@
   <br>
 
   <p>
-    全栈开发者，专注用 <b>.NET</b> 与 <b>Flutter</b> 构建 <b>Web 与移动应用</b>。<br>
-    同时在基于 <b>MCU</b> 做多个 <b>机器人 IoT</b> 项目。<br>
+    全栈开发者， <b>Flutter</b> 移动应用开发， <b>Web</b> 应用开发<br>
+    同时在开发 <b>协助机器人 IoT</b> 项目<br>
+    游戏开发爱好者<br>
     📖 在我的 <b><a href="https://kirinwiki.myproxy2.cc.cd/blog/">个人维基 / 博客</a></b> 记录学习历程、分享技术见解 👇
   </p>
 
